@@ -48,11 +48,32 @@ function caesarCipher(string, shiftFactor) {
   return encryptedString;
 }
 
+function analyzeArray(array) {
+  let sum = array[0];
+  let min = array[0];
+  let max = array[0];
+  for (let i = 1; i < array.length; i++) {
+    sum += array[i];
+    if (array[i] < min) min = array[i];
+    if (array[i] > max) max = array[i];
+  }
+  return {
+    average: Math.round(sum / array.length),
+    min,
+    max,
+    length: array.length,
+  };
+}
+
+console.log(analyzeArray([61, 69, 20, 43, 37, 4, 39, 49, 0, 32]))
+console.log(analyzeArray([4, 16, 26, 74, 42, 79, 68, 89, 61, 12]))
+
 const tests = {
   capitalize,
   reverseString,
   calculator,
   caesarCipher,
+  analyzeArray,
 };
 
 module.exports = tests;
