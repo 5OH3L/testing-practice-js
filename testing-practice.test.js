@@ -15,3 +15,8 @@ it("The calculator's basic 4 arithmetic works", () => {
   expect(tests.calculator.divide(20, 5)).toBe(4);
   expect(tests.calculator.multiply(20, 5)).toBe(100);
 });
+
+it("The string is ciphered", () => {
+  expect(tests.caesarCipher("Hello, World!", 7)).toMatch("Olssv, Dvysk!");
+  expect(tests.caesarCipher("hElLo!", 4)).toMatch("lIpPs!");
+});
