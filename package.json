@@ -1,0 +1,23 @@
+{
+  "name": "testing-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/5OH3L/testing-practice-js.git"
+  },
+  "keywords": [],
+  "author": "Sohel",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/5OH3L/testing-practice-js/issues"
+  },
+  "homepage": "https://github.com/5OH3L/testing-practice-js#readme",
+  "devDependencies": {
+    "jest": "^30.0.5"
+  }
+}
