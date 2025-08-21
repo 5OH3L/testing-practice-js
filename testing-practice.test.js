@@ -8,3 +8,10 @@ it("The string is capitalized", () => {
 it("The string is reversed", () => {
   expect(tests.reverseString("String")).toMatch("gnirtS");
 });
+
+it("The calculator's basic 4 arithmetic works", () => {
+  expect(tests.calculator.add(20, 5)).toBe(25);
+  expect(tests.calculator.subtract(20, 5)).toBe(15);
+  expect(tests.calculator.divide(20, 5)).toBe(4);
+  expect(tests.calculator.multiply(20, 5)).toBe(100);
+});
